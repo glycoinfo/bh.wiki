@@ -9,3 +9,11 @@
 ### monosaccharide DB - Glytoucan integration
 * retrieve TTL debugging - issues inserting with "&" in uri - used TTL instead of SparqlUpdate
 * query to retrieve Monosaccharide values from one Glycan in Glytoucan - to send into TTL generation
+
+### Cooperation
+* Discussed GlyTouCan-PubChem Cooperation with Issaku, Shinmachi
+* Discussed GlyTouCan-PDB Cooperation with Issaku, Aoki, Shinmachi, Kinjo, Thomas
+
+### Definition of monosaccharide
+* Continuing to develop system to make sample definition using NOC approach (matsubara)
+
