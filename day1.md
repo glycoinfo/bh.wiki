@@ -15,3 +15,8 @@
 ### Monosaccharide Ontology
 * Discussed options of using SIO terms with Michel (Thomas)
 * Added epimer relation to SIO (Michel, Thomas)
+
+### glytoucan-monosaccharidedb integration
+* discussed method to extract monosaccharide db data for new wurcs-based glytoucan.org (Aoki)
+* researched how currently extracting from monosaccharide db using glycoct format (Aoki)
+* added to system diagram new interface for monosaccharide db integration (Aoki)
