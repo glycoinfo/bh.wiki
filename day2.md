@@ -9,3 +9,6 @@
   
 ### Integration of MonosaccharideDB and GlyTouCan with PubChem
 * Working with XML data from MonosaccharideDB
+* discussion about RDF schema for msDB
+* glytoucan method to retrieve msDB ttl using REST (Aoki)
+* test case to insert msDB ttl and query it to confirm Sparql update completed (Aoki)
