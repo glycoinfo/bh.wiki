@@ -1,4 +1,6 @@
 ## Glycomics
 ### Refinement of Glycomics RDF
 * Modified GlyTouCan RDF (Shinmachi)
-* Drowing scheme figure of the GlycoEpitope RDF (Okuda)
+* Drawing scheme figure of the GlycoEpitope RDF (Okuda)
+### Cheminformatics bridging to Glycomic resources
+* Transforming monosaccharide XML using line notation parsers
