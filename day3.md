@@ -17,5 +17,5 @@
 ### Definition of monosaccharide
 * Continuing to develop system to make sample definition using NOC approach (matsubara)
 
-BioHackathon2015_GlycoGroup document
+### BioHackathon2015_GlycoGroup document
 * https://docs.google.com/document/d/1sj8tFa-lRCsxGaQ6r2InQ31IQVUkErWOp1EII7WDazo/
